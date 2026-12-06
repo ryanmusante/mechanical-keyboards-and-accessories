@@ -1,38 +1,43 @@
 # Mechanical Keyboards & Accessories
 
-Illustrated US buying guide and Dry Studio Mecha 65 owner's field guide by Ryan Musante. Revision 47, December 6, 2026. The 116-page, US Letter publication contains 214 accessories, 33 assembled keyboards, three KBDfans builds and a six-page practical reference appendix.
+**An illustrated buying guide and Dry Studio Mecha 65 owner’s field guide by Ryan Musante.** Revision 48, December 6, 2026. The 119-page US Letter edition covers 214 accessories, 33 assembled keyboards and three custom builds.
 
-[**Read or download the PDF**](Mechanical_Keyboards_and_Field_Guide.pdf) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+[Open the guide](Mechanical_Keyboards_and_Field_Guide.pdf)
 
-## Contents
+## Find your starting point
 
-| Printed pages | Section |
+| What you want to do | Printed pages |
 |---|---|
-| 2–3 | Contents and appendix links |
-| 4–13 | Alphabetical accessory index |
-| 14–69 | Illustrated accessory profiles |
-| 70–73 | Keyboard finder |
-| 74–94 | Assembled keyboards and custom builds |
-| 95–102 | Sellers, buying notes and glossary |
-| 103–109 | Mecha 65 field guide and full desk card |
-| 110–115 | Layout atlas, compatibility, budget worksheet, troubleshooting log, terminology and compact desk card |
+| Find an accessory by name or ID | 4–13 for the index, 14–69 for illustrated profiles |
+| Choose a keyboard | 70–73 for the finder, 74–91 for assembled boards, 110 for the layout atlas |
+| Price a custom build | 92–94 for build parts, 112 for the worksheet, 117 for a worked example |
+| Compare stores or interpret a catalog term | 95–99 for buying notes, 100–102 and 114 for terms |
+| Check a switch, keycap set or stabilizer | 57 for board-specific parts, 111 for compatibility, 116 for a keycap fit example |
+| Connect the Mecha 65 or trace a missed or doubled key | 104–108 for the procedures, 113 for the test log |
+| Keep the factory shortcuts at your desk | 109 and 115 for printable cards, 118 for the physical key map |
 
-Use a PDF reader that supports bookmarks and internal links. The running footer links to major sections and the appendix index. Select an underlined accessory ID to return to its exact alphabetical index row. The first contents page and the six appendix pages include direct links to relevant catalog and field-guide material. Printed page numbers match the logical PDF labels; after the unnumbered Part I opener, the file page number is one higher. For printing, use US Letter at actual size; printed pages 109 and 115 are white-background desk references.
+The contents are on pages 2–3. The unnumbered Part I opener is the fourth physical page. From printed page 4 onward, add one when a viewer or print dialog asks for a *physical* page number. For example, the compact desk card on printed page 115 is physical page 116.
 
-## Scope
+Select a finder row to open a profile. Select an underlined accessory ID in a profile to return to that exact index row. The running footers and bookmarks lead to each major section.
 
-Prices and stock are historical quotes from November 21–December 3, 2026, before tax and shipping. Prices are in USD except A043 (GBP). Recheck the exact product, configuration, availability, compatibility and seller policies before ordering. The build subtotals exclude switches, stabilizers, cables, shipping and tax unless expressly included. Mecha 65 shortcuts describe the factory layout; remapped boards and firmware may differ. The field guide preserves the documented English/Chinese manual discrepancies. The Linux tests use CachyOS and fish.
+## Use the worksheet or log
 
-## Quality and verification
+Open the PDF in a reader that supports PDF forms. On page 112, enter estimated and actual costs, add each column yourself, then save a copy. Page 113 records one diagnostic run per copy. Page 115 has fields for your firmware or mapping and preferred connection. All three pages can also be completed by hand. Use US Letter at actual size for the desk cards.
 
-All 260 embedded original JPEG streams are byte-identical to Revision 43. The 264 placements have a minimum effective resolution of 300.15 ppi; no image was recompressed, resampled or upscaled. Appendix illustrations are vectors. Effective resolution does not establish original optical sharpness.
+## Read the prices
 
-The PDF is searchable and tagged, with 359 bookmarks, 1,354 internal links and 902 external links. All 214 accessory entries have bidirectional, row-level navigation and matching historical index/profile prices. All 116 pages passed rendering in MuPDF and Poppler. Detailed release checks, the checksum and remaining limitations are in [CHANGELOG.md](CHANGELOG.md). PDF/UA conformance has not been independently validated. The PDF is not linearized; live product and URL verification, full-resolution optical assessment, screen-reader and print tests remain outstanding.
+The catalog preserves quotes recorded November 21–December 3, 2026, before tax and shipping. Amounts are in USD except accessory A043, which was quoted in GBP. Check the current seller, exact layout, switch option and delivered cost before ordering. The three custom build figures are parts subtotals. Page 117 identifies which amounts in its example are illustrative.
 
-To verify the PDF on Linux, run `sha256sum Mechanical_Keyboards_and_Field_Guide.pdf` and compare the result with the SHA-256 in [CHANGELOG.md](CHANGELOG.md). Native publication-generation sources and original supplier photos are not included.
+## Release records
 
-## License and attribution
+The audit records corrected guidance, source evidence, test coverage and the limits of this edition. The link register lists every distinct external destination by printed page, including verified options for links with explicit product variants. [Audit](AUDIT.md) · [Link register](LINKS.csv) · [Revision history](CHANGELOG.md)
 
-Original text, tables, figures and layout © 2026 Ryan Musante, [CC BY 4.0](LICENSE). Third-party photographs, product images, logos and trademarks remain the property of their respective owners and are excluded from that license. Embedded fonts retain their own licenses. Product and company names identify products only; no endorsement is implied.
+Original text, tables, figures and layout © 2026 Ryan Musante, licensed under CC BY 4.0. Third-party photographs, product images, logos and trademarks belong to their respective owners. Embedded fonts retain their own licenses. Suggested attribution is “Mechanical Keyboards & Accessories” by Ryan Musante, with the source, license and any modifications identified. [License](LICENSE)
 
-Suggested attribution: “Mechanical Keyboards & Accessories” © 2026 Ryan Musante, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with source link and indication of modifications.
+## Verify the extracted files
+
+Run this from the extracted folder. Each of the six files listed in the manifest should report `OK`.
+
+```fish
+sha256sum --check SHA256SUMS
+```

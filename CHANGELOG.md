@@ -2,6 +2,20 @@
 
 Changes to *Mechanical Keyboards & Accessories*, newest first. Entry lines take the kernel.org `subsystem: summary phrase` form, written here as `area: summary` with a lowercase area and no trailing period; change entries use the imperative mood, and `history:` lines are notes. Revision labels and dates are those printed in the PDF, except the `repo:` date, which is the packaging date.
 
+## Revision 48 — 2026-12-06
+
+PDF: `Mechanical_Keyboards_and_Field_Guide.pdf` · 119 US Letter pages · SHA-256 `62b224b1f1f5251f74200091dd161e5e82ba0271e2b4e42a95fcb47ac071e484`
+
+- catalog: correct model-specific switch, stabilizer, actuation, battery and layout guidance and link the exact low-profile Node75 option
+- field guide: cite the manufacturer manual directly and clarify USB isolation, pairing, factory reset, switch inspection and the bilingual manual differences
+- illustration: redraw the six layout diagrams and add a same-scale keycap width comparison and a factory-layout Mecha 65 shortcut map
+- buying: add a worked 68-key switch-pack and delivered-cart example and confirm every accessory price, finder quote, seller count and build subtotal against the printed data
+- forms: add 23 labeled, printable text fields to the purchase worksheet, diagnostic log and compact desk card
+- navigation: index three new appendix pages and retain all existing bookmark titles and every accessory return destination
+- distribution: enable fast web viewing and retain all 260 original JPEG streams and their 264 placements
+- validation: render all 119 pages in MuPDF and Poppler, exercise all form fields through save and reopen, check 399 distinct external targets and match all 122 explicit seller variant IDs
+- release: include the [audit](AUDIT.md), [link register](LINKS.csv) and a per-file SHA-256 manifest
+
 ## Revision 47 — 2026-12-06
 
 PDF: `Mechanical_Keyboards_and_Field_Guide.pdf` · 116 pages · SHA-256 `a6d03798c29120cf44b76fd1a24d04236ab197dc2c9941c0e1cc839583aeed87`
