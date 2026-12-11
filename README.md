@@ -2,7 +2,7 @@
 
 Ryan Musante’s illustrated US buying guide compares 180 accessory profiles, 32 assembled keyboards and three configurable builds. The owner’s field guide covers the Dry Studio Mecha 65, including factory controls and key-event testing on Arch Linux and CachyOS.
 
-**Revision 53 · December 10, 2026 · 96 US Letter pages.** [Open the illustrated guide](Mechanical_Keyboards_and_Field_Guide.pdf)
+**Revision 54 · December 10, 2026 · 96 US Letter pages.** [Open the illustrated guide](Mechanical_Keyboards_and_Field_Guide.pdf)
 
 ## Find a page
 
@@ -48,7 +48,7 @@ Open the PDF in a reader that supports forms. Save a completed copy under a new 
 
 Original guide © 2026 Ryan Musante. Original text, tables, illustrations and layout are licensed under CC BY 4.0. This edition revises and reorganizes that work. Third-party photographs, trademarks and fonts retain their respective rights. [Creative Commons license](https://creativecommons.org/licenses/by/4.0/)
 
-The supplied edition credits the repository `https://github.com/ryanmusante/mechanical-keyboards-and-accessories`. Its public availability could not be verified during this audit.
+[Project repository](https://github.com/ryanmusante/mechanical-keyboards-and-accessories)
 
 ## Verify the distributed PDF
 
@@ -61,5 +61,5 @@ sha256sum Mechanical_Keyboards_and_Field_Guide.pdf
 Expected output
 
 ```text
-18028396ec5c5bff13057b7d7d5ccfd0bf2c4489f9818046294f43a7c80a49c7  Mechanical_Keyboards_and_Field_Guide.pdf
+ad682935bf5227635fc373bc0139d37c4ea599b399a372eda45b869e7c0165cc  Mechanical_Keyboards_and_Field_Guide.pdf
 ```

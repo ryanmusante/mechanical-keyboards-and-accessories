@@ -1,5 +1,13 @@
 # Revision history
 
+## Revision 54 · December 10, 2026
+
+The ASCII85 representation of a compressed product photograph on page 83 matched GitHub’s pattern for a Vault service token. Re-encoding the original Athena 1800 photograph independently reproduced the full image stream and the flagged sequence.
+
+- Rebuilt the PDF with binary streams and verified the flagged sequence is absent from the distributed files.
+- Checked the decoded images and placement on every page against Revision 53. All 227 placements remain above 300 pixels per inch at actual US Letter size.
+- Updated the PDF checksum and project repository link.
+
 ## Revision 53 · December 10, 2026
 
 - Verified both axes of all 227 raster image placements at their final size on US Letter paper. Every placement exceeds 300 pixels per inch.
