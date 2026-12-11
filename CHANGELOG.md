@@ -1,5 +1,13 @@
 # Revision history
 
+## Revision 52 · December 10, 2026
+
+- Restored the KBDfans 68% wooden wrist rest and identified it in the foreground of the retailer’s photograph.
+- Restored both Wooting 80HE+ factory photos, the Ducky Matcha switch detail, the assembled Athena 1800, and the Agar hot-swap layout drawing. The Wooting photos show the ABS and zinc 80HE+ variants.
+- Gave the Omnitype Meka Mat’s two original views separate image placements. Enlarged the product area of the 80 Retros GB40 and the white Geon PCB film within their existing frames.
+- Removed the delivered-price example and cost-comparison worksheet. The four buying-reference pages now close Part I. The Mecha 65 desk card and key-event log retain 10 fillable fields in total.
+- Rebuilt the contents, running links, page ranges and package checksum. The illustrated guide has 96 pages.
+
 ## Revision 51 · December 10, 2026
 
 The original forest-green cover and TOFU65 3.0 photograph return in this 98-page edition. Open Sans and Noto Serif Display, ivory paper, forest-green tables, ochre captions, illustrated chapter openers, product photograph frames and ruled navigation follow the supplied design.

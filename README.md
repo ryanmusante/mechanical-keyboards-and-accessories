@@ -2,43 +2,42 @@
 
 Ryan Musante’s illustrated US buying guide compares 180 accessory profiles, 32 assembled keyboards and three configurable builds. The owner’s field guide covers the Dry Studio Mecha 65, including factory controls and key-event testing on Arch Linux and CachyOS.
 
-**Revision 51 · December 10, 2026 · 98 US Letter pages.** [Open the illustrated guide](Mechanical_Keyboards_and_Field_Guide.pdf)
+**Revision 52 · December 10, 2026 · 96 US Letter pages.** [Open the illustrated guide](Mechanical_Keyboards_and_Field_Guide.pdf)
 
 ## Find a page
 
 | Task | Pages |
 |---|---:|
-| Choose a layout, check keycap fit or compare switch families | 91–93 |
-| Interpret specifications and calculate delivered cost | 94–95 |
+| Choose a layout, check keycap fit or compare switch families | 85–87 |
+| Interpret keyboard specifications | 88 |
 | Browse the illustrated accessory chapters | 3 |
 | Find an assembled keyboard or custom build by name | 63–64 |
 | Browse accessories by purpose | 14–62 |
 | Compare ready-to-use keyboards | 65–81 |
 | Configure a TOFU65 3.0, Athena 1800 or Agar | 82–84 |
-| Connect, configure or troubleshoot a Mecha 65 | 86–89 |
-| Print a one-page Mecha 65 desk card and factory map | 90 |
-| Record a purchase estimate and actual cost | 96 |
-| Log a key-event test | 97 |
+| Connect, configure or troubleshoot a Mecha 65 | 90–93 |
+| Print a one-page Mecha 65 desk card and factory map | 94 |
+| Log a key-event test | 95 |
 | Find an accessory alphabetically | 5–13 |
-| Check source conventions and attribution | 98 |
+| Check source conventions and attribution | 96 |
 
 The contents, accessory index and keyboard finder link directly to the relevant chapters and profiles. Select an accessory or keyboard ID in a profile to return to its index entry. Printed page numbers and PDF viewer numbers match.
 
 ## Read the listings
 
-Prices were checked on December 10, 2026. Each quoted amount is linked to the relevant seller and applies to the indicated option or quantity. Compare the named variant, currency, stock and delivered price before ordering. Configurable builds are priced in the seller’s configurator. The worked cart uses illustrative amounts.
+Prices were checked on December 10, 2026. Each quoted amount is linked to the relevant seller and applies to the indicated option or quantity. Compare the named variant, currency, stock and delivered price before ordering. Configurable builds are priced in the seller’s configurator.
 
 Supplier photographs can show another finish, an installed example or one component of a bundle. Consult the kit diagram and selected product option for exact contents.
 
-## Use the worksheets
+## Use the desk card and test log
 
-Open the PDF in a reader that supports forms. Save a completed copy under a new name. The two cost columns use USD and require manual addition. Use one test log per connection and switch. The desk card, purchase worksheet and diagnostic log also print on US Letter at actual size.
+Open the PDF in a reader that supports forms. Save a completed copy under a new name. Use one diagnostic log per connection and switch. The desk card and test log also print on US Letter at actual size.
 
 ## Package and attribution
 
 | File | Contents |
 |---|---|
-| [Mechanical_Keyboards_and_Field_Guide.pdf](Mechanical_Keyboards_and_Field_Guide.pdf) | Illustrated catalog, owner’s guide, diagrams and interactive worksheets |
+| [Mechanical_Keyboards_and_Field_Guide.pdf](Mechanical_Keyboards_and_Field_Guide.pdf) | Illustrated catalog, owner’s guide, diagrams, desk card and interactive test log |
 | [README.md](README.md) | Page finder, price conventions and verification |
 | [CHANGELOG.md](CHANGELOG.md) | Audit results, source corrections and prior editions |
 | [LICENSE](LICENSE) | Full Creative Commons Attribution 4.0 International license |
@@ -58,5 +57,5 @@ sha256sum Mechanical_Keyboards_and_Field_Guide.pdf
 Expected output
 
 ```text
-6733a19d3cd74a06df7a50810641c4f8fdf9319926d2fcbbb5a2764e30b97e85  Mechanical_Keyboards_and_Field_Guide.pdf
+4f77ecd225b5b35cb658aed694716c9828968f38258e7ea0eda11855e9687011  Mechanical_Keyboards_and_Field_Guide.pdf
 ```
