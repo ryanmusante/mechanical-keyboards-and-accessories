@@ -1,5 +1,12 @@
 # Revision history
 
+## Revision 53 · December 10, 2026
+
+- Verified both axes of all 227 raster image placements at their final size on US Letter paper. Every placement exceeds 300 pixels per inch.
+- Matched eight photographs or diagrams to larger originals from KBDfans, Wooting, UniKeys, Divinikey, Omnitype and KeebsForAll. The figures retain the original subjects, colorways and credits.
+- Reduced the printed size of the Signature Plastics red Escape and DSA homing keys and the Wooting zinc-case photograph. The source pixels were preserved throughout.
+- Preserved the 96-page layout, linked contents, 215 catalog profiles and interactive desk card and test log.
+
 ## Revision 52 · December 10, 2026
 
 - Restored the KBDfans 68% wooden wrist rest and identified it in the foreground of the retailer’s photograph.
