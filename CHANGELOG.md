@@ -6,7 +6,7 @@ The illustrated guide has 97 US Letter pages. Pages 1–96 retain their position
 
 ### Catalog
 
-- Retained all 215 profiles. The [catalog register](audit/Catalog.csv) lists 213 numeric offers or ranges and three configurable builds. A086 and A204 share page 51.
+- Retained all 215 profiles, covering 213 priced offers and three configurable builds. Page 51 compares the two offers for switch pads, A086 and A204.
 - Added prices for specific variants of A010, A052, A154, A160, A175 and K033. Updated the quoted amounts for A012, A013, A162 and K006.
 - Marked A174 and A177 as starting prices. Standardized the currency notation for A043 and range precision for A161.
 - Separated the quoted seller from the photo credit. Clarified finish, quantity, contents, fit and review configurations. Corrected the Ducky Matcha keycap caption on page 68 and the same description in the Revision 52 entry below.
@@ -20,15 +20,15 @@ The illustrated guide has 97 US Letter pages. Pages 1–96 retain their position
 - Distinguished manual instructions for first receiver pairing and later use. Flagged the conflicting lighting command, standby interval and model labels.
 - Clarified the Linux key-event test, input privacy, switch inspection, desk card and result log. Tested the 10 form fields in a disposable copy.
 
-### Verification files
+### Archive contents and verification
 
-- [Sources.csv](audit/Sources.csv) identifies link destinations, relevant pages, catalog IDs and supplementary sources.
-- [Line_review.txt](audit/Line_review.txt) compares the extracted guide text and all original text files.
-- [SHA256SUMS](SHA256SUMS) covers the distributed files. The supplied license remains byte-for-byte unchanged.
+- The archive contains five files at the top level. The [illustrated guide](Mechanical_Keyboards_and_Field_Guide.pdf) and the [audit](Keyboard_Guide_Audit.pdf) contain the product and reference links.
+- The [README](README.md) lists all five files and includes SHA-256 checksums for both PDFs, this changelog and the [license](LICENSE).
+- The guide retains its original pagination, forms and bookmarks. The license text is unchanged.
 
 ## Earlier releases
 
-The entries below describe their respective releases. Their prices, page counts, links, form counts and other checks are historical. Use the Revision 55 guide and registers for the current edition.
+The entries below describe their respective releases. Prices, page counts, links and form counts refer to those editions. See the [Revision 55 guide](Mechanical_Keyboards_and_Field_Guide.pdf) for the current edition.
 
 ## Revision 54 · December 10, 2026
 

@@ -31,7 +31,7 @@ Select an index row to reach its profile. Select the profile ID to return to the
 
 ## Compare offers
 
-The December 12, 2026 review covers 213 seller offers and three configurable builds. A086 and A204 share the switch-pad comparison on page 51. The source table keeps a separate row for each offer.
+The December 12, 2026 review covers 213 seller offers and three configurable builds. Page 51 compares two offers for switch pads, A086 and A204. Each price links to its seller.
 
 - Select the price for its source. A collection may show a starting price or range that differs from the kit selected by default.
 - Use the product link for specifications. Reselect the named size, color, switch, bundle and quantity before comparing prices.
@@ -42,19 +42,17 @@ The December 12, 2026 review covers 213 seller offers and three configurable bui
 
 Open the PDF in a form-capable reader. Save your entries in a separate copy. Print pages 94 and 95 at actual size on US Letter paper. Use one log per connection and switch. Only type test keys while capturing input. End capture before entering sensitive text.
 
-## Inspect the changes
+## Archive contents
+
+All five files are in the same directory.
 
 | File | Contents |
 |---|---|
-| [Keyboard_Guide_Audit.pdf](Keyboard_Guide_Audit.pdf) | Findings, corrections, evidence limits and final checks |
-| [Catalog.csv](audit/Catalog.csv) | All 216 offers and configurations, old and new quotes, review notes and source URLs |
-| [Sources.csv](audit/Sources.csv) | PDF link targets by page, supporting references and access notes |
-| [Line_review.txt](audit/Line_review.txt) | Numbered text comparison for every PDF page and all three original text files |
+| [Mechanical_Keyboards_and_Field_Guide.pdf](Mechanical_Keyboards_and_Field_Guide.pdf) | 97-page buying guide, Mecha 65 instructions, desk card and fillable test log |
+| [Keyboard_Guide_Audit.pdf](Keyboard_Guide_Audit.pdf) | Two-page review of corrections, supporting evidence, limitations and final checks |
+| README.md | Page finder, price conventions and file verification |
 | [CHANGELOG.md](CHANGELOG.md) | Revision 55 changes and earlier release history |
 | [LICENSE](LICENSE) | Creative Commons Attribution 4.0 International legal code |
-| [SHA256SUMS](SHA256SUMS) | Checksums for all other files in this package |
-
-The CSV files use UTF-8. Import the page lists and prices as text to preserve ranges and currency symbols. A blank page column in the source register means that the URL does not appear as a link in that PDF edition.
 
 ## Attribution
 
@@ -64,19 +62,25 @@ Original guide © 2026 Ryan Musante. Original text, tables, illustrations and la
 
 ## Verify the files
 
-Run these commands in the extracted project directory before filling in the PDF. The PDF inspection commands use Poppler.
+Run this command in the extracted directory before filling in the guide. It reads the four SHA-256 checksums below and checks both PDFs, the changelog and the license. Each file should report `OK`.
 
 ```fish
-sha256sum --check SHA256SUMS
+grep --extended-regexp '^[0-9a-f]{64}  ' README.md | sha256sum --check
+```
+
+```text
+9d4874f135d9aa18df85d135c85e1f9a38b5d204d382aaa7c2fe93ef37c437bb  Mechanical_Keyboards_and_Field_Guide.pdf
+d5e8784491fa68337e7ea776d236d5caf5dc34debee672965fd8232d7d13cd31  Keyboard_Guide_Audit.pdf
+983f4706c8d2e1f8ba120e649697ef63fdc419cfd3dfa724784bbcb7520170e0  CHANGELOG.md
+9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
+```
+
+### Check the guide in Poppler
+
+```fish
 pdfinfo Mechanical_Keyboards_and_Field_Guide.pdf
 pdfimages -list Mechanical_Keyboards_and_Field_Guide.pdf
 pdffonts Mechanical_Keyboards_and_Field_Guide.pdf
 ```
 
-Each checksum should report `OK`. The guide has 97 pages at 612 × 792 points. The 227 raster placements measure at least 300.2 pixels per inch on both axes at actual size. Poppler rounds the displayed resolution. Six embedded faces cover static text. Form fields use the reader’s standard Helvetica resource.
-
-The distributed guide has this SHA-256 digest.
-
-```text
-9d4874f135d9aa18df85d135c85e1f9a38b5d204d382aaa7c2fe93ef37c437bb  Mechanical_Keyboards_and_Field_Guide.pdf
-```
+The guide has 97 pages at 612 × 792 points. The 227 raster placements measure at least 300.2 pixels per inch on both axes at actual size. Poppler rounds the displayed resolution. Static text uses six embedded font faces. Form fields use the reader’s standard Helvetica resource.
