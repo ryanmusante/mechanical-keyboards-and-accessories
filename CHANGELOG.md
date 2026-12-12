@@ -1,5 +1,35 @@
 # Revision history
 
+## Revision 55 · December 12, 2026
+
+The illustrated guide has 97 US Letter pages. Pages 1–96 retain their positions. The new subject index is on page 97. [Read the audit](Keyboard_Guide_Audit.pdf) for the review method and evidence limits.
+
+### Catalog
+
+- Retained all 215 profiles. The [catalog register](audit/Catalog.csv) lists 213 numeric offers or ranges and three configurable builds. A086 and A204 share page 51.
+- Added prices for specific variants of A010, A052, A154, A160, A175 and K033. Updated the quoted amounts for A012, A013, A162 and K006.
+- Marked A174 and A177 as starting prices. Standardized the currency notation for A043 and range precision for A161.
+- Separated the quoted seller from the photo credit. Clarified finish, quantity, contents, fit and review configurations. Corrected the Ducky Matcha keycap caption on page 68 and the same description in the Revision 52 entry below.
+- Documented conflicting retailer descriptions of JTK Hyperfuse R2. Flagged uncertainty about the X-Bows rest’s construction, the Cub Guardian Duo package quantity, the Mecha Owl material and Wooting foam compatibility.
+
+### Reading and navigation
+
+- Rebuilt the contents around the two parts of the guide. Linked 49 accessory chapters, both product indexes and 50 subjects. Added a footer link to page 97.
+- Matched product names, prices and destination pages across the illustrated entries and indexes. Added bookmarks for the three configurable builds and all other profiles.
+- Standardized typography, units, captions and source labels. Preserved the original images and all 227 placements.
+- Distinguished manual instructions for first receiver pairing and later use. Flagged the conflicting lighting command, standby interval and model labels.
+- Clarified the Linux key-event test, input privacy, switch inspection, desk card and result log. Tested the 10 form fields in a disposable copy.
+
+### Verification files
+
+- [Sources.csv](audit/Sources.csv) identifies link destinations, relevant pages, catalog IDs and supplementary sources.
+- [Line_review.txt](audit/Line_review.txt) compares the extracted guide text and all original text files.
+- [SHA256SUMS](SHA256SUMS) covers the distributed files. The supplied license remains byte-for-byte unchanged.
+
+## Earlier releases
+
+The entries below describe their respective releases. Their prices, page counts, links, form counts and other checks are historical. Use the Revision 55 guide and registers for the current edition.
+
 ## Revision 54 · December 10, 2026
 
 The ASCII85 representation of a compressed product photograph on page 83 matched GitHub’s pattern for a Vault service token. Re-encoding the original Athena 1800 photograph independently reproduced the full image stream and the flagged sequence.
@@ -18,7 +48,7 @@ The ASCII85 representation of a compressed product photograph on page 83 matched
 ## Revision 52 · December 10, 2026
 
 - Restored the KBDfans 68% wooden wrist rest and identified it in the foreground of the retailer’s photograph.
-- Restored both Wooting 80HE+ factory photos, the Ducky Matcha switch detail, the assembled Athena 1800, and the Agar hot-swap layout drawing. The Wooting photos show the ABS and zinc 80HE+ variants.
+- Restored both Wooting 80HE+ factory photos, the Ducky Matcha keycap detail, the assembled Athena 1800, and the Agar hot-swap layout drawing. The Wooting photos show the ABS and zinc 80HE+ variants.
 - Gave the Omnitype Meka Mat’s two original views separate image placements. Enlarged the product area of the 80 Retros GB40 and the white Geon PCB film within their existing frames.
 - Removed the delivered-price example and cost-comparison worksheet. The four buying-reference pages now close Part I. The Mecha 65 desk card and key-event log retain 10 fillable fields in total.
 - Rebuilt the contents, running links, page ranges and package checksum. The illustrated guide has 96 pages.
@@ -37,7 +67,7 @@ The original forest-green cover and TOFU65 3.0 photograph return in this 98-page
 
 The audit covered all four files, all 119 pages of Revision 49 and all 250 original catalog records. The new guide has 76 pages and 215 product profiles.
 
-| Catalog reconciliation | Original | Current | Disposition |
+| Catalog reconciliation | Original | Revision 50 | Disposition |
 |---|---:|---:|---|
 | Accessories | 214 | 180 | 33 entries removed. Two similar retail offers share one comparison and retain both seller links and original identifiers. |
 | Assembled keyboards | 33 | 32 | One profile removed. The remaining entries identify the model or selected variant. |
