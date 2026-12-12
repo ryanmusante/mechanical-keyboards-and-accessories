@@ -49,7 +49,6 @@ All five files are in the same directory.
 | File | Contents |
 |---|---|
 | [Mechanical_Keyboards_and_Field_Guide.pdf](Mechanical_Keyboards_and_Field_Guide.pdf) | 97-page buying guide, Mecha 65 instructions, desk card and fillable test log |
-| [Keyboard_Guide_Audit.pdf](Keyboard_Guide_Audit.pdf) | Two-page review of corrections, supporting evidence, limitations and final checks |
 | README.md | Page finder, price conventions and file verification |
 | [CHANGELOG.md](CHANGELOG.md) | Revision 55 changes and earlier release history |
 | [LICENSE](LICENSE) | Creative Commons Attribution 4.0 International legal code |
@@ -70,7 +69,6 @@ grep --extended-regexp '^[0-9a-f]{64}  ' README.md | sha256sum --check
 
 ```text
 9d4874f135d9aa18df85d135c85e1f9a38b5d204d382aaa7c2fe93ef37c437bb  Mechanical_Keyboards_and_Field_Guide.pdf
-d5e8784491fa68337e7ea776d236d5caf5dc34debee672965fd8232d7d13cd31  Keyboard_Guide_Audit.pdf
 983f4706c8d2e1f8ba120e649697ef63fdc419cfd3dfa724784bbcb7520170e0  CHANGELOG.md
 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
 ```
