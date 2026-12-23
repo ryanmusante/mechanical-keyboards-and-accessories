@@ -1,214 +1,206 @@
 # Changelog
 
-This changelog follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
-The mechanical keyboard guide uses numbered revisions. Page counts, prices and form fields refer to the edition listed.
+Notable changes in each published edition of *Mechanical Keyboards & Accessories*, newest first.
 
-## Revision 56 variant and policy corrections - 2026-12-17
+The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Editions carry whole revision numbers and do not follow Semantic Versioning. Dates are publication dates in US Pacific time (UTC−8). Page numbers and prices refer to the edition described; a profile number such as A052 always means the same product. Each heading links to that edition’s files; the newest edition links to the main branch. Revisions 44–46 and 50 were drafts, so their changes appear under the next published edition.
 
-### Fixed
-
-- Matched A052, A160 and A163 to seller records for the white Super Stick, the assembled black MJF macropad and the GMK CYL MÜT Base kit. All three prices match the December 12 catalog. TypeMachina marked the Base variant unavailable.
-- Matched the seller codes for A069 and K004 on [page 107](Mechanical_Keyboards_and_Field_Guide.pdf#page=107). Corrected the NuPhy variant link and linked all five profiles to the selected options. See the [option table](README.md#verify-the-selected-option).
-- Distinguished the personal-preference exclusion in the Mecha 65 manual from the store’s posted terms on [page 109](Mechanical_Keyboards_and_Field_Guide.pdf#page=109).
-- Corrected the reading order on [page 2](Mechanical_Keyboards_and_Field_Guide.pdf#page=2). The final four contents entries now precede Quick Start in extracted text and the accessibility tree.
-- Preserved the catalog prices, 115 pages and 215 profiles. Updated the PDF and changelog checksums.
-
-## Revision 56 corrected printing - 2026-12-16
-
-### Changed
-
-- Dated the price column and the catalog footers. Compared nine December 16 listings with the December 12 snapshot on pages 24, 55, 56 and 73 and in the [price table](README.md#price-changes-on-december-16).
-- Revised the introductions to all 49 accessory chapters and 17 assembled keyboard pages. Clarified the Q0 HE’s conflicting general and version-specific specifications.
-- Explained how to distinguish a completed keymap import, a clean ten-tap test and a successful spare-switch comparison. Added return-policy charges and the original-packaging condition.
-- Replaced all ten writing spaces on pages 94–95 with two troubleshooting checks and a worked ten-tap test. Revised the contents, bookmark and links to the example.
-- Compared two complete orders in the [delivered-cost example](README.md#delivered-cost-comparison), including the effect of a separate shipment.
-- Preserved 115 pages, 215 profiles, 227 image placements and 322 bookmarks.
-
-### Fixed
-
-- Flagged the three unconfirmed variant prices on pages 35, 36 and 40. Clarified the [return conditions](https://store.dry---studio.com/policies/refund-policy) on page 109.
-- Updated the firmware instructions to use the [desk card](Mechanical_Keyboards_and_Field_Guide.pdf#page=94) as a shortcut reference.
-- Included both A086 and A204 in the accessible label for the shared switch-pad listing.
-- Aligned the index, chapter and layout links on page 4 with the text of each choice.
-- Replaced 18 collection links and one home-page link with the corresponding product listings. Replaced unreliable variant links with available product pages and identified options that require manual selection.
-- Replaced the inaccessible Evo80 test with [Qwertykeys’ paired sound samples](https://www.qwertykeys.com/products/evo80). Explained why the two recordings cannot isolate plate sound or measure latency.
-- Removed seven obsolete link references from the PDF structure tree. Added 199 missing link descriptions and checked the association of all 1,977 active link annotations.
-- Updated the [checksums](README.md#verify-the-files). The license is unchanged.
-
-## Revision 56 expanded edition - 2026-12-16
+## [Revision 57] - 2026-12-22
 
 ### Added
 
-- Extended the [guide](Mechanical_Keyboards_and_Field_Guide.pdf) to 115 pages without moving the first 97 pages or changing the 215 profiles and December 12 prices.
-- Illustrated [QMK layers](https://docs.qmk.fm/feature_layers), key widths, row shapes and [mount positions](https://kbdfans.com/blogs/news/pbtfans-keycap-compatibility-guide) on pages 98–101.
-- Compared switch samples, magnetic revisions and [low-profile mounts](https://blog.keeb.io/low-profile-keycap-options-what-works-with-what/) on pages 102–106. Added kit contents and case clearance checks.
-- Added variant checks, a shipping comparison for Revision 49’s whole-pack example and a damaged-delivery record on pages 107–109.
-- Added separate wired and wireless tests, event examples and a sample support report on pages 110–115.
-- Linked [Q0 HE and K2 HE switch revisions](README.md#check-fit-before-comparing-prices), [K3 Max switch colors](README.md#compare-offers) and sound samples for both Anodized Ink Evo80 variants.
+- Pages on firmware and key assignment and on connecting a split keyboard, and a chart of the layouts’ widths.
+- A safety page for batteries, power, cables, static electricity, firmware, magnets and typed secrets, and labeled cautions beside the steps they protect.
+- Glossary of 76 terms inside the guide, and a subject index with 209 entries for the whole book. The old index had 50 and did not cover pages 98–115.
+- Comparison tables for bags, cables, keycap storage, keycap profiles, number pads, tools, and the case sizes of 75% and tenkeyless keyboards.
+- The same specification table in every keyboard profile, and KBDfans’ terms for returns, cancellation, damage, warranty and duty (page 44).
+- Priced examples for the three KBDfans builds, which Revision 56 listed without a price, and key layouts for the TOFU65 3.0 and Athena 1800.
+- Drawings: ANSI and ISO keys and two bottom rows to scale; stem positions, force curves, plugs, clearances and the path of a letter as schematics.
+- Factory functions of the Mecha 65 that its manual omits: F1 to F12, Windows or Mac layout, and battery status.
+- Descriptions of what each picture shows, for screen readers. Most of the old ones repeated the product name.
 
 ### Changed
 
-- Kept the 97-page proof’s filename. Check the cover date and [verification values](README.md#verify-the-files) to identify the expanded edition.
-- Explained how to record [Mecha 65 firmware](README.md#check-the-mecha-65-controls) and check whether a browser edit reached the keyboard.
-- Distinguished letters from macros and layer actions in the [ten-tap test](README.md#interpret-a-ten-tap-test). Matched the fish commands on page 112 and named the Arch package for `fuser`.
-
-### Fixed
-
-- Corrected both price and specification links for the black Special Edition K2 HE with Nebula V2 (`K2H-F1G`) on page 75 and the Lunar White US ANSI Node75 with Red nano switches (`NO75-LPRD-WH-AN-US-00`) on page 78.
-
-## Companion notes for the 97-page proof - 2026-12-16
-
-### Added
-
-- Added model-specific switch advice, a stepped Caps Lock fit check and a selector for Choco-Heart.
-- Restored Revision 49’s open-device check and added examples of repeated and lost events.
-
-### Fixed
-
-- Clarified receiver pairing, later selection and conflicting manual tables.
-- Linked the page finder and corrected the archived Revision 55 link. Left the proof and license unchanged.
-
-## Revision 56 - 2026-12-15
-
-### Added
-
-- Restored the buying glossary and delivered-cost worksheet in the README and whole-pack budgeting on page 96.
-- Added a README link to the Lunar White US ANSI Node75 while keeping the original offer in the proof.
-
-### Changed
-
-- Converted the ten entry fields on pages 94–95 to blank boxes for handwritten notes.
-- Split the shortcuts on pages 2 and 4 into individual links. Grouped 215 product links with their index rows and marked background graphics as decorative.
-- Updated the README for four files and three checksums. Linked the archived Revision 55 audit after its removal from the repository.
-- Kept 304 bookmarks and 227 image placements. The proof had 1,277 internal links.
-
-### Fixed
-
-- Replaced 13 mirror links on pages 90–94 with page links to the [manufacturer’s bilingual manual](https://store.angrymiao.com/pages/user-manual).
-- Identified the PETBRICK 65 Calico comparison photo and distinguished charging from a working USB data connection.
-- Restored host shutdown behavior and the seven-layer limit. Kept both readings of the standby timer and slash-key action.
-- Clarified when to stop capturing input or inspecting a switch.
-
-## Revision 55 - 2026-12-12
-
-### Added
-
-- Added a 50-topic index on page 97, linked 49 accessory chapters and both product indexes, and bookmarked all profiles.
-- Published the [illustrated guide](https://github.com/ryanmusante/mechanical-keyboards-and-accessories/blob/6da517ea39b07c470cb452ea55737276cf40549d/Mechanical_Keyboards_and_Field_Guide.pdf) and [evidence review](https://github.com/ryanmusante/mechanical-keyboards-and-accessories/blob/6da517ea39b07c470cb452ea55737276cf40549d/Keyboard_Guide_Audit.pdf) in a five-file package with checksums for both PDFs, the changelog and the [license](LICENSE).
-- Priced specific variants of A010, A052, A154, A160, A175 and K033. Covered 213 priced offers and three builds across 215 profiles.
-
-### Changed
-
-- Updated A012, A013, A162 and K006. Marked A174 and A177 as starting prices and standardized currency and ranges for A043 and A161.
-- Separated seller names from photo credits. Flagged conflicting JTK Hyperfuse R2 descriptions and uncertainties about the X-Bows rest, Cub Guardian Duo quantity, Mecha Owl material and Wooting foam fit.
-- Distinguished first receiver pairing from later use and flagged conflicting manual labels. Clarified input privacy, switch inspection and the ten-field desk card and log.
-
-### Fixed
-
-- Corrected the Ducky Matcha keycap caption on page 68 and in the Revision 52 history.
-
-## Revision 54 - 2026-12-10
-
-### Fixed
-
-- Replaced ASCII85 image streams with binary streams. The encoded Athena 1800 photo on page 83 had triggered a false Vault token alert. Preserved all 227 image placements above 300 ppi.
-- Updated the PDF checksum and repository link.
-
-## Revision 53 - 2026-12-10
-
-### Changed
-
-- Replaced eight images with larger originals. Reduced the printed size of the Signature Plastics Escape and DSA homing keys and the Wooting zinc case. All 227 placements exceeded 300 ppi on US Letter paper.
-
-## Revision 52 - 2026-12-10
-
-### Changed
-
-- Rebuilt navigation for 96 pages and retained ten fillable fields on the desk card and event log.
-- Separated the two Meka Mat views and enlarged details of the GB40 and white Geon PCB film.
+- The guide has 123 pages instead of 115 and runs in this order: choosing, keyboards, accessories, Mecha 65, reference. The worked examples of the old pages 98–115 are now in Parts I, II and IV. The 49 accessory chapters are now 14 sections. Profile numbers are unchanged.
+- The keyboard finder fits on one page instead of two and now compares key count, connection and switches.
+- Layouts and keycap widths are redrawn: every key of six layouts at one scale, and nine widths instead of four.
+- The Tars Works Tars T1 (K030) stands with the tenkeyless keyboards. Its back is marked 80%.
+- Prices were read on December 22, 2026. Of 213 offers, 200 were read again; 37 prices have changed since December 12. A151 is now quoted in the 80% size, and A043 in US dollars, not pounds. Regular prices stand beside sale prices again.
+- Profiles state the size, mount, material or limit that decides fit, from the maker or, where it gives no value, from the seller’s listing.
+- Pictures fill their frames or stand whole on a plain ground. Known renderings, drawings and montages are marked “Image”. Pictures that showed another finish, kit or quantity were replaced or say so in the caption. All 235 pictures print above 300 ppi on US Letter paper.
+- The README is shorter. Its glossary, option codes, cost example and Mecha 65 notes moved into the guide.
 
 ### Removed
 
-- Removed the delivered-price example and comparison worksheet.
+- The December 16 price table and the note on the December 17 price check.
+- Evidence labels such as “[high]”, the link to the ManualsLib copy of the Mecha 65 manual, and the advice about a “Not connected” message that belongs to another keyboard.
 
 ### Fixed
 
-- Restored the KBDfans 68% wooden wrist rest, both Wooting 80HE+ finishes, Ducky Matcha keycap detail, assembled Athena 1800 and Agar hot-swap diagram.
+- Stock is shown again: 17 offers were sold out and one was a pre-order. Offers of B&H Photo, Best Buy and Keebio, 13 in all, could not be read and keep a dated price with a dagger.
+- Option codes in price links, 20 of which Revision 56 had removed. 126 of 213 links carry one, against 27 in Revision 56.
+- Switch advice for the Keychron K2 HE, which is sold in three versions, and for the Q1 HE and Q1 HE 8K, which take different switches.
+- Name of the MMD EIF68 (K027), printed as ELF68.
+- Profiles A037, A066 and A023: the Keychron pouch for the K3 is 346 × 142 mm, not 346 × 118 mm; the Keychron LSA V2 set also excludes the K3, K5, K5 SE and K7; and Angry Miao, not Dry Studio, makes the Hover wrist rest.
+- Color shortcut of the Mecha 65. Fn + slash changes the light color, as the Chinese half of the manual and the maker’s editor say.
+- Return terms for the Mecha 65, which differ between the Dry Studio and Angry Miao stores.
 
-## Revision 51 - 2026-12-10
+## [Revision 56] - 2026-12-17
+
+### Added
+
+- Worked examples on pages 98–115 for layouts and keycap fit, switches and build parts, ordering and delivery, and Mecha 65 diagnostics.
+- December 16 prices for nine listings on pages 24, 55, 56 and 73, shown with the December 12 prices.
+- Warnings on pages 93 and 109 to stop using the keyboard if the case bulges or the battery may be damaged.
+- Mecha 65 behavior when the computer shuts down (page 90) and the limit of seven layers (page 91).
+- Buying glossary, delivered-cost comparison and product-option checks in the README.
 
 ### Changed
 
-- Restored the forest-green cover, TOFU65 3.0 photograph, illustrated part openings and original accessory chapter order.
-- Rebuilt the accessory index, keyboard finder and footer links for 98 pages. Retained 215 profiles, 216 offer or configuration entries and 28 form fields.
-
-## Revision 50 - 2026-12-10
-
-### Changed
-
-- Reorganized 119 pages into 76 with matching printed and PDF page numbers, 260 bookmarks, 323 distinct external URLs and 28 form fields.
-- Combined A086 and A204 in one comparison. [CannonKeys](https://cannonkeys.com/products/cannonkeys-switch-pads) and [Mino Keys](https://minokeys.com/products/pcb-switch-pads) each listed 120 switch pads in three materials.
-- Distinguished published figures from illustrative budgets. Of 216 offers or configurations, 207 had a numeric price or range. Physical fit, behavior and final checkout totals still require local checks.
-- Combined the shortcut cards into one factory diagram with two personal settings.
+- Price columns and catalog footers now give the price date, December 12, 2026.
+- Citations of the Mecha 65 manual now open the maker’s PDF instead of the ManualsLib copy.
+- The PDF now passes the automated PDF/UA-1 checks in veraPDF. Revision 55 failed four rules.
+- Introductions to the 49 accessory chapters and 17 keyboard pages were rewritten.
 
 ### Removed
 
-- Removed 33 of 214 accessories and one of 33 assembled keyboards. After the switch-pad consolidation, 180 accessories, 32 keyboards and three builds remained.
+- The ten fillable fields on pages 94 and 95. Page 95 shows a completed test example instead of a blank log.
+- Option codes in 22 price links. Some product pages open on a different size, color or material, so select the quoted option.
 
 ### Fixed
 
-- Corrected [Feng Studio 3×3 DS V3](https://fengstudio.ca/products/switch-break-in-machine-3-3-ds-v3) capacity to 36 switches in either mode, 18 per plate.
-- Distinguished the two [Q0 HE switch families](https://www.keychron.com/products/keychron-q0-he-qmk-wireless-custom-number-pad). Each edition accepted only its own family.
-- Clarified [kit fit](https://kbdfans.com/blogs/news/pbtfans-keycap-compatibility-guide), [TOFU65 options](https://kbdfans.com/products/tofu65-3-0), the separate [Athena cover plate](https://kbdfans.com/products/athena-1800) and conditional [Agar assembly](https://kbdfans.com/products/ready-to-use-agar-wired-hotswap-version-with-pbtfans-target).
-- Documented Mecha 65 receiver pairing and conflicting [manual](https://store.angrymiao.com/pages/user-manual) instructions for lighting on pages 9 and 43 and standby on pages 10 and 44. See the [bilingual page index](https://www.manualslib.com/manual/4638622/Dry-Studio-Mecha-65.html).
-- Separated physical taps from [presses, releases and repeats](https://docs.kernel.org/input/event-codes.html). Specified that the [event device](https://man.archlinux.org/man/evtest.1.en) must be reselected after changing connections.
+- Nineteen price links that opened a collection or a home page instead of the product.
+- Links for A052, A069, A160, A163, K004 and K008, which now open the quoted option.
 
-## Revision 49 - 2026-12-06
-
-### Changed
-
-- Clarified receiver controls, connection modes, credits and worksheet printing.
-
-## Revision 48 - 2026-12-06
-
-### Changed
-
-- Expanded keycap fit checks, cart calculations, form fields and the factory shortcut map.
-
-## Revision 47 - 2026-12-06
+## [Revision 55] - 2026-12-12
 
 ### Added
 
-- Added return links from accessory profiles.
+- Subject index with 50 topics on page 97, linked from the page footers.
+- Prices for A010, A052, A154, A160, A175 and K033, which Revision 54 listed without one.
+
+### Changed
+
+- Prices were rechecked on December 12, 2026. A012, A013, A162 and K006 have new prices, and A174 and A177 are marked as starting prices.
+- Product notes give more sizes, kit contents and fit limits. The seller is named separately from the photo credit.
+- Notes on JTK Hyperfuse R2, the X-Bows wrist rest, Cub Guardian Duo and Mecha Owl point out conflicting or incomplete seller details.
+
+### Removed
+
+- “Sold out” labels on 11 profiles. Page 96 has a general note on stock.
 
 ### Fixed
 
-- Corrected appendix destinations.
+- Caption on page 68. The second Ducky Matcha photograph shows the undersides of the keycaps, not a switch.
 
-## Revision 46 - 2026-12-06
+## [Revision 54] - 2026-12-10
+
+### Fixed
+
+- Chance string in the format of a HashiCorp Vault token, which secret scanners can flag. It came from the text encoding of a photograph in Revision 53. Images and page data are now stored in binary form, and the file is 3.9 MB smaller.
+
+## [Revision 53] - 2026-12-10
+
+### Fixed
+
+- Eleven images that printed below 300 ppi. Eight were replaced by larger originals and three are printed smaller. All 227 images now exceed 300 ppi on US Letter paper.
+
+## [Revision 52] - 2026-12-10
 
 ### Added
 
-- Added contextual appendix links and more specific reference labels.
-
-## Revision 45 - 2026-12-06
-
-### Added
-
-- Integrated the illustrated reference pages and printable desk card.
-
-## Revision 44 - 2026-12-06
+- Pictures left out of Revision 51: the KBDfans 68% wooden wrist rest, the Ducky Matcha keycaps, the assembled Athena 1800 and the Agar hot-swap layout drawing.
 
 ### Changed
 
-- Reworked navigation, images and the separate reference companion.
+- The buying reference moved from pages 91–94 to pages 85–88, ahead of the Mecha 65 guide. The guide has 96 pages.
 
-## Revision 43 - 2026-12-03
+### Removed
 
-### Added
+- The delivered-price example and the purchase worksheet with its 18 fillable fields.
 
-- Added distribution notes and the license on 2026-12-04.
+### Fixed
+
+- Photographs of the Wooting 80HE+. Revision 51 showed the original 80HE.
+
+## [Revision 51] - 2026-12-10
 
 ### Changed
 
-- Refreshed the catalog selections.
+- The guide was rebuilt with 98 pages instead of 119. Printed page numbers now match the PDF.
+- Prices were rechecked on December 10, 2026. Separate sale prices are no longer shown.
+- One profile now compares the CannonKeys and Mino Keys switch pads (A086 and A204).
+- One Mecha 65 desk card replaces two cards and a shortcut map.
+
+### Removed
+
+- The Unicomp New Model M and 33 accessories, mostly for soldering, lubing and tuning switches. The catalog now has 180 accessories, 32 keyboards and three builds.
+- The seller directory, glossary, trade-off notes and itemized totals for the KBDfans builds.
+
+### Fixed
+
+- Capacity of the Feng Studio 3×3 DS V3 (A178). It holds 36 switches, 18 on each plate.
+- Switch compatibility of the Keychron Q0 HE (A049). The Gateron Double-Rail and Ultra-Fast Lime versions each accept only their own switches.
+
+## [Revision 49] - 2026-12-06
+
+### Added
+
+- License terms and image credits on printed page 99.
+
+### Changed
+
+- Text in the fillable fields now shrinks to fit.
+
+### Fixed
+
+- Actuation and bottom-out forces of both HMX Xinhai switches (A181).
+- Polling rates of the Lemokey P1 HE: 1 kHz over USB and 2.4 GHz, 125 Hz over Bluetooth.
+- Luminkey60 Pro description. The keyboard detects Windows and macOS automatically instead of using a toggle.
+- Receiver steps on the compact Mecha 65 desk card. Hold Fn + T for the first connection and tap it to return.
+
+## [Revision 48] - 2026-12-06
+
+### Added
+
+- Keycap fit, a worked cart and a map of the Mecha 65 factory shortcuts on printed pages 116–118.
+- 23 fillable fields in the purchase worksheet, test log and compact desk card.
+
+### Changed
+
+- Layout diagrams on printed page 110 were redrawn.
+
+### Fixed
+
+- Fit of the Wooting 60HE plate (A090). It does not accept the screw-in stabilizers of the factory 60HE v2.
+- Specifications of the Akko 5075 V5 TMR, Keychron V6 Max, MoErgo Glove80 and Tars T1.
+- USB test for the Mecha 65. It starts with the receiver removed and Bluetooth disconnected.
+
+## [Revision 47] - 2026-12-06
+
+### Added
+
+- Reference appendix on printed pages 110–115 with layout diagrams, compatibility checks, a purchase worksheet, a test log, illustrated terms and a compact Mecha 65 desk card.
+- Links from all 214 accessory IDs back to the index.
+
+### Removed
+
+- The PDF/UA-1 declaration, which returned in Revision 56.
+
+## [Revision 43] - 2026-12-04
+
+### Added
+
+- First published edition, dated December 3 on the cover. Its 110 pages cover 214 accessories, 33 assembled keyboards, three KBDfans builds and the Dry Studio Mecha 65. Prices date from November 21 to December 3, 2026.
+- Creative Commons Attribution 4.0 International license for the original text, tables, figures and layout.
+
+[Revision 57]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/main
+[Revision 56]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/75b337c6d1ba8e624cdb8ca1da7e65207e47a482
+[Revision 55]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/abb9b2fcb97b493437fe148efb9bcc1c2bf03751
+[Revision 54]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/70908fd436cce5040031e2e6842e30e2032fb54a
+[Revision 53]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/dc359055718dff2f98735e5f338feb77b624fa2b
+[Revision 52]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/30050eb0206b7d9146fe671afaa7cf504ab2f7d3
+[Revision 51]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/38dfe61f966e03f1fbe0434f665b7f73a0ffa5df
+[Revision 49]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/8f0c728117d233462b980b6e7fdfd079f4e811ec
+[Revision 48]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/e9844b11d52a8ff6df8668f998e5b727d33cce29
+[Revision 47]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/e0976af6295765941d72347966c1b60c06855675
+[Revision 43]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/517df5ce78328aeb6fcabeb9a8abfb1f11c12316
