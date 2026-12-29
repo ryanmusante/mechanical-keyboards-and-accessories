@@ -1,8 +1,8 @@
 # Mechanical Keyboards & Accessories
 
-An illustrated US buying guide with 180 accessory profiles, 32 assembled keyboards and three KBDfans builds, and an owner’s field guide to the Dry Studio Mecha 65. By Ryan Musante.
+Ryan Musante’s illustrated US guide covers 32 assembled keyboards, three KBDfans builds and 180 accessory profiles. It includes a Dry Studio Mecha 65 field guide and illustrated strap instructions for three keyboards.
 
-**[Open the guide](Mechanical_Keyboards_and_Field_Guide.pdf)** · Revision 57 · December 22, 2026 · 123 pages, US Letter · PDF, 16 MB · [CC BY 4.0](LICENSE) · [Changelog](CHANGELOG.md)
+**[Open the guide](Mechanical_Keyboards_and_Field_Guide.pdf)** · Revision 58 · December 28, 2026 · 125 pages, US Letter · PDF, 18.2 MB · [CC BY 4.0](LICENSE) · [Changelog](CHANGELOG.md)
 
 Download the PDF before you use it. GitHub’s preview ignores the links inside a PDF.
 
@@ -15,9 +15,9 @@ Download the PDF before you use it. GitHub’s preview ignores the links inside 
 | II · Keyboards | [23–47](Mechanical_Keyboards_and_Field_Guide.pdf#page=23) | One-page finder, 32 keyboards in five layout groups, three KBDfans builds with priced examples |
 | III · Accessories | [48–98](Mechanical_Keyboards_and_Field_Guide.pdf#page=48) | 180 profiles in 14 sections, from cleaning brushes to toolkits |
 | IV · Mecha 65 field guide | [99–111](Mechanical_Keyboards_and_Field_Guide.pdf#page=99) | Pairing, shortcuts, desk card, key tests, support and returns |
-| Reference | [112–123](Mechanical_Keyboards_and_Field_Guide.pdf#page=112) | Glossary, product index, subject index, sources |
+| Reference | [112–125](Mechanical_Keyboards_and_Field_Guide.pdf#page=112) | Glossary, product index, subject index, sources and [keyboard straps](Mechanical_Keyboards_and_Field_Guide.pdf#page=124) |
 
-Each product has one profile: picture, quoted option, price, the facts that decide whether it fits, and links to the store and the sources. No product was tested for this guide.
+Catalog profiles show the quoted option, price, fit requirements and sources. The two strap examples are separate from the catalog. No products or strap placements were physically tested for this guide.
 
 ## Find what you need
 
@@ -38,14 +38,16 @@ Each product has one profile: picture, quoted option, price, the facts that deci
 | Compare the return terms for the Mecha 65 | [111](Mechanical_Keyboards_and_Field_Guide.pdf#page=111) |
 | Look up a product by name | [115–120](Mechanical_Keyboards_and_Field_Guide.pdf#page=115) |
 | Look up a subject | [121–122](Mechanical_Keyboards_and_Field_Guide.pdf#page=121) |
+| Choose a strap for a Keychron K2 HE, Dry Studio Mecha 65 or Royal Kludge RK84 | [124](Mechanical_Keyboards_and_Field_Guide.pdf#page=124) |
+| Fit a cord loop or two-post ribbon | [125](Mechanical_Keyboards_and_Field_Guide.pdf#page=125) |
 
 The printed page number equals the position in the file. If your reader ignores a page link, enter the number.
 
 ## How to read the prices
 
-- Prices were read on December 22, 2026, in the stores’ US view, in US dollars, before tax and shipping. They belong to the option named in the profile.
+- Catalog prices were checked on December 22, 2026. The strap examples on page 124 were checked on December 28. All prices are in US dollars before tax and shipping.
 - “Sale” marks a reduced price. The regular price stands beside it.
-- A dagger (†) marks a price of an earlier date. B&H Photo, Best Buy and Keebio refuse automated reading, so 13 of 213 offers carry one.
+- A dagger (†) marks an earlier price. The December 22 review could not verify 13 of 213 catalog offers from B&H Photo, Best Buy and Keebio.
 - “From” is the lowest price among the options in stock. “Example” is the sum of the parts in a KBDfans build.
 - Compare the option, the stock and the total at checkout before you order.
 
@@ -60,15 +62,15 @@ Found an error? Tell the author on the [project’s page](https://github.com/rya
 
 ## Verify the download
 
-On Linux, run this command in the folder that holds the four files, in fish or bash. It prints `OK` three times.
+In the extracted folder, run the following command. It prints `OK` for each of the three checked files.
 
-```sh
+```fish
 grep --extended-regexp '^[0-9a-f]{64}  ' README.md | sha256sum --check -
 ```
 
 ```text
-719228b06f5249eb3e7e019e02532fbd4c9907bde3a1fddb04f8e0b789ee3b96  Mechanical_Keyboards_and_Field_Guide.pdf
-81fb6b6a9ebaf849e828facac97538bc9384408c557417826c4d0ce252ac0f1c  CHANGELOG.md
+e02ff2526ef49033feea36f8a7f0ed816d46c9ab8f9657777574dc1aa67da8dc  Mechanical_Keyboards_and_Field_Guide.pdf
+0c0b5d0c3b3d94ec7399ae05bc6346a127a05da0e2f1aaf087cd3aa3e8529595  CHANGELOG.md
 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
 ```
 

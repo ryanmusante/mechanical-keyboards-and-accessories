@@ -4,6 +4,22 @@ Notable changes in each published edition of *Mechanical Keyboards & Accessories
 
 The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Editions carry whole revision numbers and do not follow Semantic Versioning. Dates are publication dates in US Pacific time (UTC−8). Page numbers and prices refer to the edition described; a profile number such as A052 always means the same product. Each heading links to that edition’s files; the newest edition links to the main branch. Revisions 44–46 and 50 were drafts, so their changes appear under the next published edition.
 
+## [Revision 58] - 2026-12-28
+
+### Added
+
+- A two-page keyboard strap guide (124–125) for the Keychron K2 HE, Dry Studio Mecha 65 and Royal Kludge RK84. It compares two sellers and shows how to check the mounting surface, loop a cord and fasten a ribbon.
+- Links from the contents, measuring guide, K2 HE profile, accessories overview, Mecha 65 setup, subject index and sources.
+
+### Changed
+
+- The guide has 125 pages. Pages 1–123 and all catalog identifiers retain their numbering.
+- The two strap examples use December 28 US prices and sit outside the numbered catalog. The catalog retains its December 22 review date and earlier marked quotes.
+
+### Fixed
+
+- Rebuilt the PDF’s fast web view data to correct page, shared-object and bookmark offsets.
+
 ## [Revision 57] - 2026-12-22
 
 ### Added
@@ -193,7 +209,8 @@ The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.
 - First published edition, dated December 3 on the cover. Its 110 pages cover 214 accessories, 33 assembled keyboards, three KBDfans builds and the Dry Studio Mecha 65. Prices date from November 21 to December 3, 2026.
 - Creative Commons Attribution 4.0 International license for the original text, tables, figures and layout.
 
-[Revision 57]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/main
+[Revision 58]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/main
+[Revision 57]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/3653dc8bbc02613216d372ddec97f44dbd7d5dd4
 [Revision 56]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/75b337c6d1ba8e624cdb8ca1da7e65207e47a482
 [Revision 55]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/abb9b2fcb97b493437fe148efb9bcc1c2bf03751
 [Revision 54]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/70908fd436cce5040031e2e6842e30e2032fb54a
