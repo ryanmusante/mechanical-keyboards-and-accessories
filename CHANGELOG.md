@@ -1,8 +1,31 @@
 # Changelog
 
-Notable changes in each published edition of *Mechanical Keyboards & Accessories*, newest first.
+Changes to *Mechanical Keyboards & Accessories* appear in reverse chronological order. Dates use US Pacific time. Page references and prices belong to the edition described. Retired product numbers stay retired. Revisions 44–46 and 50 were drafts and are covered by the following editions.
 
-The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Editions carry whole revision numbers and do not follow Semantic Versioning. Dates are publication dates in US Pacific time (UTC−8). Page numbers and prices refer to the edition described; a profile number such as A052 always means the same product. Each heading links to that edition’s files; the newest edition links to the main branch. Revisions 44–46 and 50 were drafts, so their changes appear under the next published edition.
+## Revision 59 - 2026-12-28
+
+### Changed
+
+- Revised the guide to 115 pages. The accessory catalog now covers 143 profiles in 14 sections. All 32 assembled keyboards and three builds remain.
+- Placed the two keyboard-strap pages at the start of Reference (pages 103–104), ahead of the glossary (pages 105–107), product index (pages 108–112), subject index (pages 113–114) and sources (page 115).
+- Replaced the delivered-cost example with a comparison of two keyboard cases. The shipping amounts illustrate how to compare checkout totals.
+- Kept keyboard specifications, compatibility checks, testers, storage, tools and repair instructions.
+- Raised muted gray-green, bronze and cover-caption text colors to WCAG 2.2 AAA contrast (at least 7.06:1 against paper, table tint and dark banners), darkened the page 19 schematic’s reference and witness strokes to WCAG 2.2 SC 1.4.11 contrast (3.89:1), supersampled 174 cover, product and tool images so all 198 raster placements print above 403 ppi (404–970 ppi), and shifted the product index’s gutter letters clear of 0.25 in printer margins.
+
+### Removed
+
+- Removed standalone switches and sample packs (A176 and A179–A186).
+- Removed A023, A051, A070 and A078 because available customer ratings averaged below 4 out of 5. Review counts were small. Some products had no public score.
+- Removed 24 other profiles and the secondary offer A204 after checking availability, fit, conflicting specifications and evidence supporting a recommendation.
+
+### Fixed
+
+- Replaced the Chocolatier Choco-Heart picture (A069, pages 48 and 78) with KBDfans’ high-resolution rendering (`Image: KBDfans`) and updated its screen-reader `/Alt` descriptions on both pages (`on a white background.`).
+- Updated US import-duty guidance on pages 21 and 44 for the suspended US$800 *de minimis* exemption, added the Akko 5075 V5 TMR’s 0.005 mm Rapid Trigger step and 10,000 mAh battery (page 33), noted Angry Miao’s USB browser configurator alongside desktop AM Master and pointed its download link to `ammaster.angrymiao.com/en/am-master/` (page 94), normalized the B&H JJC ST-CP1 product link and black Latenpow Take Control strap price (page 103), unified `Tars × Kailh` multiplication symbols (pages 24 and 38), clarified the K032 connection note (page 24), and aligned the ten-tap pass probability on page 100 (`about 35%`).
+- Moved the plug-diameter arrow onto the USB plug housing (page 19), added the missing `1u` key label and matching `/Alt` detail to the TOFU65 3.0 7u bottom-row drawing (page 45), added `(pinout)` and `(ESD)` on page 4, updated the VIA QMK URL’s trailing slash (page 16), and pointed the glossary’s `40s kit` entry to page 9.
+- Corrected fit, USB connection, power, firmware and troubleshooting advice. Clarified when to stop a repair.
+- Updated the contents, illustrations, cross-references, links, bookmarks and both indexes: corrected five subject-index page citations (`3u spacebars` to 76, `Cables, internal` to 87, `Linear switches` to 37, `Stream controllers` to 69 and `Tactile switches` to 36), ordered `Switches, choosing` ascending (`11, 13`), reordered the `A007` bookmark on page 60 and six strap-link tab positions into front-to-back page order, normalized ten subject-index link tooltips, closed 30 link-underline overshoots, callout/footer spacing gaps and 16 subject-index spacing offsets, and added 363 trailing spaces across wrapped or adjacent tagged text runs so screen-reader and copied words never concatenate. Preserved the surviving product IDs and marked earlier price quotes.
+- Updated the file checksums and reading guide. The PDF retains accessibility tags. Formal PDF/UA conformance has not been revalidated.
 
 ## [Revision 58] - 2026-12-28
 
@@ -209,7 +232,7 @@ The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.
 - First published edition, dated December 3 on the cover. Its 110 pages cover 214 accessories, 33 assembled keyboards, three KBDfans builds and the Dry Studio Mecha 65. Prices date from November 21 to December 3, 2026.
 - Creative Commons Attribution 4.0 International license for the original text, tables, figures and layout.
 
-[Revision 58]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/main
+[Revision 58]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/03e8258d21f4d7018fd5b986388a18a88225f45b
 [Revision 57]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/3653dc8bbc02613216d372ddec97f44dbd7d5dd4
 [Revision 56]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/75b337c6d1ba8e624cdb8ca1da7e65207e47a482
 [Revision 55]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories/tree/abb9b2fcb97b493437fe148efb9bcc1c2bf03751
