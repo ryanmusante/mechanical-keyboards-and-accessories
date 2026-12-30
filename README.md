@@ -64,8 +64,8 @@ grep --extended-regexp '^[0-9a-f]{64}  ' README.md | sha256sum --check -
 ```
 
 ```text
-b284dd0e459e93495c5f9d4bee79058190e5906ebfb6d588cfe00a7b8b7f0c3a  Mechanical_Keyboards_and_Field_Guide.pdf
-938c0abd30fd7c36bc1a0719a952eb529b865f356ced667d7514f20eda936ce4  CHANGELOG.md
+aa8e5e7afcb6e396347274ef8f10182d7ee40a655baeb082f3ffde272fdb4a3e  Mechanical_Keyboards_and_Field_Guide.pdf
+a22cbef14b57db19b31970abf5150342e85b40e4dead70d8e251a79408a99b31  CHANGELOG.md
 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
 ```
 
