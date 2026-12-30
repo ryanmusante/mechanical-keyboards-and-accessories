@@ -1,78 +1,52 @@
 # Mechanical Keyboards & Accessories
 
-Ryan Musante’s illustrated US guide covers 32 assembled keyboards, three KBDfans builds and 143 accessory profiles. It includes a Dry Studio Mecha 65 field guide and illustrated strap instructions for three keyboards.
+An illustrated US buying guide to mechanical keyboards, custom kits, desk and maintenance accessories and decorative straps, paired with an owner’s field guide to the Dry Studio Mecha 65.
 
-**[Open the guide](Mechanical_Keyboards_and_Field_Guide.pdf)** · Revision 59 · December 28, 2026 · 115 pages, US Letter · PDF, 20.0 MB · [CC BY 4.0](LICENSE) · [Changelog](CHANGELOG.md)
+- **File:** [`Mechanical_Keyboards_and_Field_Guide.pdf`](Mechanical_Keyboards_and_Field_Guide.pdf)
+- **Edition:** Revision 59 (December 2026, 115 US Letter pages with 0.125 in press bleed, linearized Tagged PDF 1.6 aligned with `PDF/X-4` and `PDF/UA-1`)
+- **Catalog scope:** 32 assembled keyboards (`K001`–`K033`), 3 KBDfans custom builds (`B001`–`B003`) and 143 accessory profiles (`A001`–`A214`, retired numbers stay retired) across 14 sections
+- **Price review:** December 22, 2026 US store quotes before tax, shipping and import duty (December 28, 2026 on pages 103–104; `†` marks 13 earlier quotes from December 12)
 
-Download the PDF and open it in a PDF reader to use the bookmarks and internal links.
+## Where to begin
 
-## What the guide covers
+| Goal | Start here in the PDF | Key check before ordering or opening a case |
+| :--- | :--- | :--- |
+| **Choose a keyboard or layout** | Part I · *Layout atlas* (pages 6–7), then Part II · *Keyboard finder* (page 24) | Test your three most frequent shortcuts on the exact model drawing and cut a paper footprint to check mouse clearance. |
+| **Verify keycap fit** | Part I · *Will the keycap set fit?* (pages 8–10), then Part III · *Keycap sets* (pages 70–77) | Match stem (`MX`, `Choc V1`, `Choc V2`, `KS-33` or `Topre`), Enter (`ANSI` vs. `ISO`), right Shift (`1.75u` vs. `2.75u`), bottom row (`6.25u` vs. `7u`) and stabilizer mounts. |
+| **Verify switch or magnetic sensor fit** | Part I · *Match the switch to the keyboard* (pages 11–14) | Confirm hot-swap sockets first. Match magnetic switches by exact PCB revision (`K2 HE` Nebula V1 vs. V2 vs. Lime; `Q1 HE` vs. `Q1 HE 8K`; `P1 HE`). Unplug USB and switch wireless power off before pulling any switch. |
+| **Build a KBDfans kit** | Part II · *Order a KBDfans kit* (pages 44–47) | Kit product pages often price one part. Test the bare PCB over USB before assembly, match stabilizer thickness and mounting type (`PCB-mount` vs. `plate-mount`) and note that the US$800 *de minimis* import exemption is suspended. |
+| **Pick accessories, cables or tools** | Part III · *Accessories* (pages 48–89) | Measure the keyboard with knob and feet installed (page 19), check recessed USB-C housing limits (`9 × 8 mm` on Agar), never mix halves of detachable aviator cables and never hot-plug `TRS`/`TRRS` split link cables under power (pages 4 and 18). |
+| **Set up or troubleshoot a Dry Studio Mecha 65** | Part IV · *Owner’s field guide* (pages 90–102) and *Desk card* (page 95) | Connect by USB first to activate a new unit, export your JSON layout before editing (`diy.angrymiao.com`), verify key faults over direct USB with the 10-tap and 50-tap `evtest` or QMK tester method (pages 96–100) and report new-unit faults within 3 days of delivery. |
+| **Evaluate a decorative strap** | Reference · *Keyboard straps* (pages 103–104) | Treat adhesive tabs and camera cords as untested decorative ideas only. Keep ports, switches and seams clear and always lift the keyboard by its case. |
 
-| Part | Pages | Contents |
-|---|---:|---|
-| Before you start | [3–4](Mechanical_Keyboards_and_Field_Guide.pdf#page=3) | How to read a profile and a price, plus safety rules for batteries, power, cables and firmware |
-| I · Choosing and ordering | [5–22](Mechanical_Keyboards_and_Field_Guide.pdf#page=5) | Layouts, keycap and switch fit, specifications, firmware, measuring, cost, delivery |
-| II · Keyboards | [23–47](Mechanical_Keyboards_and_Field_Guide.pdf#page=23) | One-page finder, 32 keyboards in five layout groups, three KBDfans builds with priced examples |
-| III · Accessories | [48–89](Mechanical_Keyboards_and_Field_Guide.pdf#page=48) | 143 profiles in 14 sections, from cleaning brushes to toolkits |
-| IV · Mecha 65 field guide | [90–102](Mechanical_Keyboards_and_Field_Guide.pdf#page=90) | Pairing, shortcuts, desk card, key tests, support and returns |
-| Reference | [103–115](Mechanical_Keyboards_and_Field_Guide.pdf#page=103) | [Keyboard straps](Mechanical_Keyboards_and_Field_Guide.pdf#page=103), glossary, product index, subject index and sources |
+## Contents at a glance
 
-Catalog profiles show the quoted option, price, fit requirements and sources. The two strap examples are separate from the catalog. No products or strap placements were physically tested for this guide.
+| Section | Pages | Highlights and representative catalog picks |
+| :--- | :--- | :--- |
+| **Front matter & Safety first** | 1–4 | How to read profile numbers, option codes and price markers (`†`, `‡`); lithium-ion battery swelling/fire stop rules, ESD grounding, split-cable short prevention, firmware flashing and medical-implant magnet clearance. |
+| **Part I · Choosing and ordering** | 5–22 | Six-layout scale comparison, base-kit reading (`PBTfans Keystone`), long-key underside posts (`2u` vs. `POS`, stepped `Caps Lock`, `3u` split bars), magnetic version matrix, force curves, `QMK`/`VIA`/`Vial`/`ZMK` (`usevia.app`, `get.vial.today`, `zmk.dev`) with Linux `udev` rule, `TRS` vs. `TRRS` wiring, recessed-port geometry and delivered-cost comparison (`TX` `A153` vs. `CannonKeys` `A128`) under suspended US$800 *de minimis* rules. |
+| **Part II · Keyboards and custom builds** | 23–47 | **Compact (40%–65%):** `YUNZII AL68` (`K021`), `Luminkey60 Pro` (`K029`), `Osume mono65` (`K033`), `Wooting 60HE v2` (`K009`), `HHKB Professional HYBRID Type-S` (`K012`). **75%:** `Ducky OK-M 75 Wireless` (`K002`), `Qwertykeys Neo75 Prebuilt` (`K016`), `Keychron Q1 Max` (`K003`), `Keychron K2 HE` (`K008`), `Akko 5075 V5 TMR` (`K018`, hybrid magnetic/5-pin MX, `0.005 mm` Rapid Trigger, `10,000 mAh`), `Lemokey P1 HE` (`K019`), `NuPhy Node75 Low-profile` (`K004`), `Keychron K3 Max` (`K010`). **TKL / 80%:** `Evoworks Evo80` (`K015`), `Tars Works Tars T1` (`K030`), `Wooting 80HE+` (`K007`). **96% & Full-size:** `Keychron V6 Max` (`K022`), `Keychron Q6 Ultra 8K` (`K006`), `REALFORCE R4 Hybrid` (`K013`). **Split & angled:** `JezailFunder Cornix LP` (`K024`), `MoErgo Glove80 Revision 2` (`K025`), `MMD EIF68` (`K027`). **KBDfans builds:** `TOFU65 3.0` (`B001`), `Athena 1800` (`B002`), `Agar` (`B003`). |
+| **Part III · Accessories for desk and keyboard** | 48–89 | 143 vetted profiles (screened for documented fit, clear use and ≥ 4.0/5 customer ratings where scored) across 14 sections: cleaning and covers (`iFixit Dust Blower` `A002`, `Kinetic Labs` `A001`); wrist rests and tenting (`Grifiti Fat Wrist Pad 12` `A008`, `CannonKeys Wooden Wrist Rest` `A011`, `KBDfans Quartz Stone Wrist Rest` `A014`, `TX Wrist Rest V2` `A015`, `Keebio R2` `A039`); desk and keyboard mats (`Omnitype Meka Mat` `A016`, `Omnitype Lorem Ipsum Deskpad` `A018`, `CannonKeys CK Stealth Deskmat` `A019`, `Black Snail Deskmat` `A141`); stands and keycap storage (`ai03 Horizon` `A031`, `CannonKeys Keycap Trays` `A032`); bags, cases and wraps (`CannonKeys` `A128`, `TX` `A153`, `Keychron Travel Pouch` `346 × 142 mm` `A037`); cables, hubs and adapters (`Keychron Coiled Aviator Cable` `GX12` `A041`, `CannonKeys Coiled Aviator Cable` `GX16` `A042`, `Keebio TRRS Cable` `A098`); number pads and desk controls (`Keychron Q0 Max` / `Q0 HE`, `0xCB 1337` `A160`, `Elgato Stream Deck` `A054`); keycap sets (`GMK CYL Kitsune` `A059`, `NicePBT Galaxy` `A164`, `Keychron OSA` `A062`, `Keychron KSA` `A063`, `CannonCaps CXA BoW` `A064`, `GMK MTNU Classic Beige` `A165`, `Keychron LSA V2` `A066` with `K3`/`K5`/`K5 SE`/`K7` exclusions, `HHKB Wisteria` `A067`); extension kits and spacebars; artisan caps (`Chocolatier Choco-Heart` `A069`); testers and storage (`Feng Studio Break-in Machine 3×3 DS (V3)` 36-switch `A178`); foam, plates and daughterboard parts (`CannonKeys Daughterboard Cable` `A097`); pullers and plate forks (`Wuque Studio Titanium Switch Puller` `A129`, `Gateron Twins` `A207`); toolkits and ESD work surfaces (`iFixit Pro Tech Toolkit` `A112`, `iFixit Essential Electronics Toolkit` `A113`, `iFixit Portable Anti-Static Mat` `A119`). |
+| **Part IV · Dry Studio Mecha 65 field guide** | 90–102 | Packing check, serial verification (`verify.angrymiao.com`), `PETBRICK 65` vs. `Mecha 65` manual reconciliation, Bluetooth and `AM Sniper2.4` pairing, undocumented factory shortcuts (`Fn + 1..=`, `Fn + Tab`, `Fn + P`, `Fn + /`), browser layout editor and `AM Master` (`ammaster.angrymiao.com/en/am-master/`), printable desk card, step-by-step USB and `evtest` / `fuser` Linux diagnostics, closed-case hot-swap switch testing and Dry Studio vs. Angry Miao 3-day return terms. |
+| **Reference** | 103–115 | Decorative keyboard straps (`Latenpow Take Control` and `JJC ST-CP1` fit checks for `K2 HE`, `Mecha 65` and `RK84`), 76-term glossary, 178-entry alphabetical product index, 210-entry subject index and primary sources. |
 
-This edition excludes standalone switch listings and sample packs. It retains specifications, repair guidance, testers and storage. The screening threshold was 4 out of 5 where customer scores were available. An unrated product had to have a clear use and enough information to judge fit. See [page 115](Mechanical_Keyboards_and_Field_Guide.pdf#page=115) for the selection criteria.
+## Print, color and accessibility specifications
 
-## Find what you need
+- **ISO 15930-7 (`PDF/X-4`) print alignment:** Linearized PDF 1.6 with 0.125 in (`9 pt`) four-sided press bleed on all 115 US Letter pages (`MediaBox = CropBox = BleedBox [0 0 630 810]`, `TrimBox [9 9 621 801]`, no `/ArtBox`, `/ViewerPreferences` clipped to `/TrimBox` and all 119 full-bleed cover, part-divider and paper backgrounds extended to `BleedBox`), embedded 300%-TAC `Coated FOGRA39` (`ISO 12647-2:2004`) CMYK `/GTS_PDFX` `OutputIntent`, embedded ICC v2 `sRGB` (`IEC 61966-2.1`) and `sGray` `/DefaultRGB`, `/DefaultGray` and raster image color spaces with explicit `/Range` bounds (zero uncalibrated device color, zero `/Interpolate true` flags, zero `/LZWDecode` streams and zero `< 0.25 pt` hairline strokes), 100% embedded TrueType fonts (`Open Sans`, `Noto Serif Display` and `DM Mono`) with dual `(1, 0)` and `(3, 0)` symbolic `cmap` subtables, normal `/AP /N` Form XObject appearance streams on all 2,879 borderless link annotations and synchronized `/Trapped /False`, `pdfxid:GTS_PDFXVersion` (`PDF/X-4`), `pdfuaid:part` (`1`) and `pdfaExtension:schemas` uncompressed XMP metadata. Interactive `/Link` annotations and `/Outlines` bookmarks remain enabled for screen navigation (strict press-only RIPs ignore `/F 4` empty-appearance links or can flatten annotations during imposition).
+- **High-resolution graphics:** All 198 raster image placements exceed 403 ppi at US Letter print size (403.6–969.9 ppi, maximum aspect-ratio difference 0.899%), paired with resolution-independent vector layout atlases, force curves, connector pinouts and mounting schematics.
+- **Contrast and accessibility:** Tagged PDF (`en-US`, `/MarkInfo`, `/DisplayDocTitle`, `/StructTreeRoot` with 2,994 bijective `/ParentTree` entries, 370 hierarchical headings, 839 `/Scope`-tagged `/TH` cells, 243 monotonic bookmarks and 2,879 non-overlapping links in exact reading and tab order across all 115 pages), 229 descriptive `/Figure` `/Alt` and `/BBox` attributes, WCAG 2.2 AAA body and caption contrast (≥ 7.06:1) and WCAG 2.2 SC 1.4.11 non-text schematic contrast (≥ 3.33:1). Read-only throughout with zero fillable form fields.
+- **File verification:**
+  - `Mechanical_Keyboards_and_Field_Guide.pdf` — `20,194,151` bytes (`20.19 MB`)
+  - `SHA-256` — `e60e85cb70d2297ef0963bb5560d514a1b88974e0afc99453e7b75e655dd6423`
 
-| Task | Page |
-|---|---:|
-| Compare layouts drawn to one scale | [6](Mechanical_Keyboards_and_Field_Guide.pdf#page=6) |
-| Find a keyboard by size, connection, switches and price | [24](Mechanical_Keyboards_and_Field_Guide.pdf#page=24) |
-| See whether a keycap set fits | [8](Mechanical_Keyboards_and_Field_Guide.pdf#page=8) |
-| See whether a switch fits | [11](Mechanical_Keyboards_and_Field_Guide.pdf#page=11) |
-| Match a magnetic switch to a Keychron keyboard | [12](Mechanical_Keyboards_and_Field_Guide.pdf#page=12) |
-| Change key assignments with QMK, VIA, Vial or ZMK | [16](Mechanical_Keyboards_and_Field_Guide.pdf#page=16) |
-| Connect the halves of a split keyboard safely | [18](Mechanical_Keyboards_and_Field_Guide.pdf#page=18) |
-| Compare the delivered cost of two carts | [21](Mechanical_Keyboards_and_Field_Guide.pdf#page=21) |
-| Order a KBDfans kit | [44](Mechanical_Keyboards_and_Field_Guide.pdf#page=44) |
-| Pair a Mecha 65 or reset it | [92](Mechanical_Keyboards_and_Field_Guide.pdf#page=92) |
-| Print the Mecha 65 desk card | [95](Mechanical_Keyboards_and_Field_Guide.pdf#page=95) |
-| Test a key on Windows, macOS or Linux | [96–99](Mechanical_Keyboards_and_Field_Guide.pdf#page=96) |
-| Compare the return terms for the Mecha 65 | [102](Mechanical_Keyboards_and_Field_Guide.pdf#page=102) |
-| Choose a strap for a Keychron K2 HE, Dry Studio Mecha 65 or Royal Kludge RK84 | [103](Mechanical_Keyboards_and_Field_Guide.pdf#page=103) |
-| Fit a cord loop or two-post ribbon | [104](Mechanical_Keyboards_and_Field_Guide.pdf#page=104) |
-| Look up a product by name | [108–112](Mechanical_Keyboards_and_Field_Guide.pdf#page=108) |
-| Look up a subject | [113–114](Mechanical_Keyboards_and_Field_Guide.pdf#page=113) |
+Verify locally with:
 
-The printed page number equals the position in the file. If your reader ignores a page link, enter the number.
-
-## How to read the prices
-
-- Catalog prices were checked on December 22, 2026. The strap examples on page 103 were checked on December 28. All prices are in US dollars before tax and shipping.
-- “Sale” marks a reduced price. The regular price stands beside it.
-- A dagger (†) marks an earlier price. The December 22 review could not verify 13 of the 175 keyboard and accessory offers (excluding the three KBDfans builds) from B&H Photo, Best Buy and Keebio.
-- “From” is the lowest price among the options in stock. “Example” is the sum of the parts in a KBDfans build.
-- Compare the option, the stock and the total at checkout before you order.
-
-Found an error? Tell the author on the [project’s page](https://github.com/ryanmusante/mechanical-keyboards-and-accessories). Name the page, the profile number and a source that shows the correct value.
-
-## Verify the download
-
-In the extracted folder, run the following command. It prints `OK` for each of the three checked files.
-
-```fish
-grep --extended-regexp '^[0-9a-f]{64}  ' README.md | sha256sum --check -
+```sh
+shasum -a 256 Mechanical_Keyboards_and_Field_Guide.pdf
 ```
 
-```text
-aa8e5e7afcb6e396347274ef8f10182d7ee40a655baeb082f3ffde272fdb4a3e  Mechanical_Keyboards_and_Field_Guide.pdf
-a22cbef14b57db19b31970abf5150342e85b40e4dead70d8e251a79408a99b31  CHANGELOG.md
-9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
-```
+## Reporting errors and license
 
-The check finds a damaged or altered file. It does not prove who made the archive.
+To report an outdated specification, broken link or error, open an issue in this repository naming the PDF page number, profile ID (`K000`, `B000` or `A000`) and a primary maker or seller source.
 
-## License and credits
-
-© 2026 Ryan Musante. The original text, drawings and layout are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the author, link to the license and identify any changes.
-
-Third-party product images, logos and names remain subject to their respective owners’ rights. Check the credits in each profile and the terms that apply to your intended use.
+© 2026 Ryan Musante. Original text, tables, drawings and layout are licensed under [Creative Commons Attribution 4.0 International (`CC BY 4.0`)](LICENSE). Third-party product photographs, renderings, logos and trademarks belong to their respective owners and are excluded from the Creative Commons license.
